@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashish Raj | VAPT and SOC projects</title>
+<meta name="description" content="Cybersecurity projects and write-ups by Ashish Raj, covering VAPT and SOC work.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="#top" class="logo">Ashish Raj</a>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#learning">Learning</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero">
+<div><h1>I test how systems break, and watch for when they do.</h1>
+<p>I’m Ashish Raj. I’ve worked on both sides of security: VAPT (finding weaknesses) and SOC (detecting and responding).</p>
+<div class="links"></div></div>
+<div class="term" aria-hidden="true"><p>$ whoami</p><p>ashish_raj</p><p>$ ls work/</p><p class="red">vapt/</p><p class="blue">soc/</p><p>$ <span class="cursor"></span></p></div>
+</section>
+<section id="about"><h2>About</h2>
+<p>My interest is in seeing an issue from both ends. On the VAPT side I look for vulnerabilities and document them with a proof of concept. On the SOC side I look at how activity shows up to defenders. This site collects the evidence.</p>
+<p>I’m currently an IT Infra Support Engineer at Rigel Networks, handling incidents, Active Directory accounts, patching and network support, while practising SOC and penetration testing in labs.</p></section>
+<section id="projects"><h2>Projects</h2>
+<div class="filters"><button data-f="All" aria-pressed="true">All</button><button data-f="VAPT" aria-pressed="false">VAPT</button><button data-f="SOC" aria-pressed="false">SOC</button></div>
+<div class="grid" id="projectGrid"></div></section>
+<section id="learning"><h2>Practical learning</h2><p>Hands-on labs, kept separate from certifications.</p><div class="grid" id="learnGrid"></div></section>
+<section id="certs"><h2>Certifications</h2><div class="grid" id="certGrid"></div></section>
+<section id="community"><h2>Achievements and community</h2><div class="grid" id="communityGrid"></div></section>
+<section id="contact"><h2>Contact</h2><p>Open to talking about VAPT and SOC work.</p><div class="links"></div></section>
+</main>
+<footer>© Ashish Raj</footer>
+<dialog id="modal"><button id="close">Close</button><div id="detail"></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
